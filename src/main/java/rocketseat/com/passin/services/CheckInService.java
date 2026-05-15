@@ -15,7 +15,8 @@ import java.util.Optional;
 public class CheckInService {
     private final CheckinRepository checkinRepository;
 
-    public void registerCheckIn(Attendee attendee){
+    public void registerCheckIn(Attendee attendee) {
+        Objects.requireNonNull(attendee, "attendee cannot be null");
         this.verifyCheckInExists(attendee.getId());
 
         CheckIn newCheckIn = new CheckIn();

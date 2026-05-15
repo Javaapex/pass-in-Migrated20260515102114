@@ -1,0 +1,309 @@
+
+1.0!qlikaccel_Fernanda-Kipper_pass-inJavaFrontend"1778821062713*java2.Bò
+
+E
+@src/main/java/rocketseat/com/passin/services/CheckInService.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+rocketseat.com.passin.services7
+2
+-rocketseat.com.passin.services.CheckInService9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(37:2)14
+
+simple-name15
+
+CheckInService16
+
+Service18
+
+unknown19
+
+annotated by20
+%
+Recovered#typeBindingLService;022
+
+
+uses23
+
+RequiredArgsConstructor25
+5
+/Recovered#typeBindingLRequiredArgsConstructor;027
+E
+?rocketseat.com.passin.services.CheckInService.checkinRepository29
+
+field30
+
+private31
+
+(16:5)-(16:55)32
+
+checkinRepository33
+:
+4rocketseat.com.passin.repositories.CheckinRepository35
+
+is type36
+P
+Jrocketseat.com.passin.services.CheckInService#registerCheckIn(LAttendee;)V38
+
+method39
+
+(18:5)-(27:6)40
+
+registerCheckIn41
+&
+ Recovered#typeBindingLAttendee;043
+
+	has param44
+
+
+references45
+\
+Vrocketseat.com.passin.services.CheckInService#verifyCheckInExists(Ljava/lang/String;)V47
+
+calls48
+%
+Recovered#typeBindingLCheckIn;050
+
+(29:5)-(32:6)51
+
+verifyCheckInExists52
+f
+`rocketseat.com.passin.services.CheckInService#getCheckIn(Ljava/lang/String;)Ljava/util/Optional;54
+
+(34:5)-(36:6)55
+
+
+getCheckIn56
+s
+mrocketseat.com.passin.repositories.CheckinRepository#findByAttendeeId(Ljava/lang/String;)Ljava/util/Optional;58J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¥
+M
+37G
+373839 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+M
+46G
+464739 *
+1 (%28:5B$
+
+
+11
+31
+
+
+13
+51
+
+
+15
+52
+
+21
+212219
+
+17
+171819
+M
+53G
+535439 *
+1" "((28:5B$
+
+
+11
+12
+
+
+13
+55
+
+
+15
+56
+
+24
+242519
+
+57
+575819
+
+26
+262719
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+28G
+282930 *
+1% (628:5B$
+
+
+11
+31
+
+
+13
+32
+
+
+15
+33
+
+34
+343519
+
+42
+424319
+
+49
+495019r†
+
+81720*
+1 (	
+
+82123*
+1 (	
+
+82420*
+1 (
+
+82623*
+1 (
+
+283436*
+1 ($
+
+283423*
+1 ($
+
+283423*
+1% (6
+
+374244*
+1! ()
+
+374236*
+1* (2
+
+374223*
+1! ()
+
+37845*
+1	 (!
+
+374648*
+1 (!
+
+37845*
+1	 (
+
+37823*
+1	 (
+
+37845*
+1	 (
+
+374936*
+1 (
+
+374923*
+1	 (
+
+37823*
+1	 (
+
+37845*
+1	 (
+
+373423*
+1 (
+
+372845*
+1 (
+
+464923*
+1 (
+
+46845*
+1) (8
+
+465348*
+1. (8
+
+46845*
+1) (-
+
+46823*
+1) (-
+
+46845*
+1) (-
+
+534923*
+1" "(
+
+533445*
+1# #(7
+
+535748*
+1#' #(7
+
+53823*
+1# #(
+
+53845*
+1# #(
+
+533423*
+1# #(&
+
+532845*
+1# #(&

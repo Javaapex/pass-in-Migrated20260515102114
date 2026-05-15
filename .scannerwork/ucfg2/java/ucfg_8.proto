@@ -1,0 +1,17 @@
+
+¡rocketseat.com.passin.services.AttendeeService#registerAttendee(Lrocketseat/com/passin/domain/attendee/Attendee;)Lrocketseat/com/passin/domain/attendee/Attendee;K
+Asrc/main/java/rocketseat/com/passin/services/AttendeeService.java2 2($"1*Ý
+13 3(€
+~
+4 4(
+%0"__id*f
+
+__unknown_file (J*H0
+.rocketseat.com.passin.services.AttendeeService"
+attendeeRepository"K
+5 5(?
+=
+newAttendee.rocketseat.com.passin.domain.attendee.Attendee:I
+2% 2(9=
+newAttendee.rocketseat.com.passin.domain.attendee.AttendeeB20
+.rocketseat.com.passin.services.AttendeeServiceH

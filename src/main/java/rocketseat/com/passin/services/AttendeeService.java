@@ -28,7 +28,8 @@ public class AttendeeService {
         return this.attendeeRepository.findByEventId(eventId);
     }
 
-    public AttendeesListResponseDTO getEventsAttendee(String eventId){
+    public AttendeesListResponseDTO getEventsAttendee(String eventId) {
+        Objects.requireNonNull(eventId, "eventId cannot be null");
         List<Attendee> attendeeList = this.getAllAttendeesFromEvent(eventId);
 
         List<AttendeeDetails> attendeeDetailsList = attendeeList.stream().map(attendee -> {
@@ -40,17 +41,20 @@ public class AttendeeService {
         return new AttendeesListResponseDTO(attendeeDetailsList);
     }
 
-    public void verifyAttendeeSubscription(String email, String eventId){
+    public void verifyAttendeeSubscription(String email, String eventId) {
+        Objects.requireNonNull(email, "email cannot be null");
         Optional<Attendee> isAttendeeRegistered = this.attendeeRepository.findByEventIdAndEmail(eventId, email);
         if(isAttendeeRegistered.isPresent()) throw new AttendeeAlreadyExistException("Attendee is already registered");
     }
 
-    public Attendee registerAttendee(Attendee newAttendee){
+    public Attendee registerAttendee(Attendee newAttendee) {
+        Objects.requireNonNull(newAttendee, "newAttendee cannot be null");
         this.attendeeRepository.save(newAttendee);
         return newAttendee;
     }
 
-    public void checkInAttendee(String attendeeId){
+    public void checkInAttendee(String attendeeId) {
+        Objects.requireNonNull(attendeeId, "attendeeId cannot be null");
         Attendee attendee = this.getAttendee(attendeeId);
         this.checkInService.registerCheckIn(attendee);
     }
@@ -59,7 +63,8 @@ public class AttendeeService {
         return this.attendeeRepository.findById(attendeeId).orElseThrow(() -> new AttendeeNotFoundException("Attendee not found with ID: " + attendeeId));
     }
 
-    public AttendeeBadgeResponseDTO getAttendeeBadge(String attendeeId, UriComponentsBuilder uriComponentsBuilder){
+    public AttendeeBadgeResponseDTO getAttendeeBadge(String attendeeId, UriComponentsBuilder uriComponentsBuilder) {
+        Objects.requireNonNull(uriComponentsBuilder, "uriComponentsBuilder cannot be null");
         Attendee attendee = this.getAttendee(attendeeId);
 
         var uri = uriComponentsBuilder.path("/attendees/{attendeeId}/check-in").buildAndExpand(attendeeId).toUri().toString();

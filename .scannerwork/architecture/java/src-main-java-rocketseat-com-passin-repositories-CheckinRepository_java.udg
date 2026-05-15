@@ -1,0 +1,109 @@
+
+1.0!qlikaccel_Fernanda-Kipper_pass-inJavaFrontend"1778821062118*java2.BÖ
+L
+Gsrc/main/java/rocketseat/com/passin/repositories/CheckinRepository.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"rocketseat.com.passin.repositories7
+9
+4rocketseat.com.passin.repositories.CheckinRepository9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(8:1)-(10:2)14
+
+simple-name15
+
+CheckinRepository16
++
+%Recovered#typeBindingLJpaRepository;018
+
+unknown19
+
+
+implements20
+
+
+uses21
+%
+Recovered#typeBindingLCheckIn;023
+s
+mrocketseat.com.passin.repositories.CheckinRepository#findByAttendeeId(Ljava/lang/String;)Ljava/util/Optional;25
+
+method26
+
+(9:5)-(9:59)27
+
+findByAttendeeId28J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¿
+
+17
+171819
+G
+8B
+8910 *
+1 (#:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+24G
+242526 *
+1	 	('28:5B$
+
+
+11
+12
+
+
+13
+27
+
+
+15
+28
+
+22
+222319ri
+
+81720*
+1, (K
+
+81721*
+1, (9
+
+82221*
+1: (A
+
+242221*
+1	 	(

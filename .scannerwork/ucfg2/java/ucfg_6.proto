@@ -1,0 +1,16 @@
+
+krocketseat.com.passin.services.AttendeeService#getAllAttendeesFromEvent(Ljava/lang/String;)Ljava/util/List;K
+Asrc/main/java/rocketseat/com/passin/services/AttendeeService.java (2"1*¤
+1 (€
+~
+ (&
+%0"__id*f
+
+__unknown_file (J*H0
+.rocketseat.com.passin.services.AttendeeService"
+attendeeRepository"
+ (>
+"":'
+3 (A
+eventIdjava.lang.StringB20
+.rocketseat.com.passin.services.AttendeeServiceH

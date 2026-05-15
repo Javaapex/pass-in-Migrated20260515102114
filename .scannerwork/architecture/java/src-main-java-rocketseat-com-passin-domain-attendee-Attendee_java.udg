@@ -1,0 +1,382 @@
+
+1.0!qlikaccel_Fernanda-Kipper_pass-inJavaFrontend"1778821056819*java2.B€
+F
+Asrc/main/java/rocketseat/com/passin/domain/attendee/Attendee.java2
+	
+type3
+	
+MAIN4
+
+package6
+*
+%rocketseat.com.passin.domain.attendee7
+3
+.rocketseat.com.passin.domain.attendee.Attendee9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(12:1)-(35:2)14
+
+simple-name15
+
+Attendee16
+
+Entity18
+
+unknown19
+
+annotated by20
+$
+Recovered#typeBindingLEntity;022
+
+
+uses23
+
+Table25
+#
+Recovered#typeBindingLTable;027
+
+Getter29
+$
+Recovered#typeBindingLGetter;031
+
+Setter33
+$
+Recovered#typeBindingLSetter;035
+
+AllArgsConstructor37
+0
+*Recovered#typeBindingLAllArgsConstructor;039
+
+NoArgsConstructor41
+/
+)Recovered#typeBindingLNoArgsConstructor;043
+7
+1rocketseat.com.passin.domain.attendee.Attendee.id45
+
+field46
+
+private47
+
+(19:5)-(21:23)48
+
+id49
+
+Id51
+ 
+Recovered#typeBindingLId;053
+
+GeneratedValue55
+,
+&Recovered#typeBindingLGeneratedValue;057
+9
+3rocketseat.com.passin.domain.attendee.Attendee.name59
+
+(23:5)-(24:25)60
+
+
+name61
+
+Column63
+$
+Recovered#typeBindingLColumn;065
+:
+4rocketseat.com.passin.domain.attendee.Attendee.email67
+
+(26:5)-(27:26)68
+
+email69
+:
+4rocketseat.com.passin.domain.attendee.Attendee.event71
+
+(29:5)-(31:25)72
+
+event73
+
+Event75
+
+is type76
+
+	ManyToOne78
+'
+!Recovered#typeBindingLManyToOne;080
+
+
+JoinColumn82
+(
+"Recovered#typeBindingLJoinColumn;084
+>
+8rocketseat.com.passin.domain.attendee.Attendee.createdAt86
+
+(33:5)-(34:37)87
+
+	createdAt88J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j 
+
+40
+404119
+M
+58G
+585946 *
+1 (28:5B$
+
+
+11
+47
+
+
+13
+60
+
+
+15
+61
+
+17
+171819
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+64
+646519
+
+28
+282919
+M
+66G
+666746 *
+1 (28:5B$
+
+
+11
+47
+
+
+13
+68
+
+
+15
+69
+
+38
+383919
+
+42
+424319
+
+34
+343519
+
+77
+777819
+
+54
+545519
+M
+70G
+707146 *
+1 (28:5B$
+
+
+11
+47
+
+
+13
+72
+
+
+15
+73
+
+81
+818219
+
+62
+626319
+M
+85G
+858646 *
+1" "($28:5B$
+
+
+11
+47
+
+
+13
+87
+
+
+15
+88
+
+56
+565719
+
+83
+838419
+
+79
+798019
+
+24
+242519
+
+36
+363719
+
+26
+262719
+
+30
+303119
+
+21
+212219
+
+32
+323319
+
+74
+747519
+
+50
+505119
+
+52
+525319
+M
+44G
+444546 *
+1 (28:5B$
+
+
+11
+47
+
+
+13
+48
+
+
+15
+49rƒ
+
+81720*
+1 (
+
+82123*
+1 (
+
+82420*
+1 (
+
+82623*
+1 (
+
+82820*
+1 (
+
+83023*
+1 (
+
+83220*
+1 (
+
+83423*
+1 (
+
+83620*
+1 (
+
+83823*
+1 (
+
+84020*
+1 (
+
+84223*
+1 (
+
+445020*
+1 (
+
+445223*
+1 (
+
+445420*
+1 (4
+
+445623*
+1 (
+
+586220*
+1 (
+
+586423*
+1 (
+
+666220*
+1 (
+
+666423*
+1 (
+
+707476*
+1 (
+
+707720*
+1 (
+
+707923*
+1 (
+
+708120*
+1 (5
+
+708323*
+1 (
+
+707423*
+1 (
+
+707423*
+1 (
+
+856220*
+1! !(!
+
+856423*
+1! !(

@@ -23,7 +23,9 @@ public class AttendeeController {
     }
 
     @PostMapping("/{attendeeId}/check-in")
-    public ResponseEntity registerCheckIn(@PathVariable String attendeeId, UriComponentsBuilder uriComponentsBuilder){
+    public ResponseEntity registerCheckIn(@PathVariable String attendeeId, UriComponentsBuilder uriComponentsBuilder) {
+        Objects.requireNonNull(uriComponentsBuilder, "uriComponentsBuilder cannot be null");
+        Objects.requireNonNull(attendeeId, "attendeeId cannot be null");
         this.attendeeService.checkInAttendee(attendeeId);
 
         var uri = uriComponentsBuilder.path("/attendees/{attendeeId}/badge").buildAndExpand(attendeeId).toUri();

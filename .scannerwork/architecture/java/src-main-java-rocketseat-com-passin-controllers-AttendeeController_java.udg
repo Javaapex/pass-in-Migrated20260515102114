@@ -1,0 +1,338 @@
+
+1.0!qlikaccel_Fernanda-Kipper_pass-inJavaFrontend"1778821051012*java2.B˛
+L
+Gsrc/main/java/rocketseat/com/passin/controllers/AttendeeController.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!rocketseat.com.passin.controllers7
+9
+4rocketseat.com.passin.controllers.AttendeeController9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(35:2)14
+
+simple-name15
+
+AttendeeController16
+
+RestController18
+
+unknown19
+
+annotated by20
+,
+&Recovered#typeBindingLRestController;022
+
+
+uses23
+
+RequestMapping25
+,
+&Recovered#typeBindingLRequestMapping;027
+
+RequiredArgsConstructor29
+5
+/Recovered#typeBindingLRequiredArgsConstructor;031
+J
+Drocketseat.com.passin.controllers.AttendeeController.attendeeService33
+
+field34
+
+private35
+
+(17:5)-(17:51)36
+
+attendeeService37
+
+AttendeeService39
+
+is type40
+Ö
+rocketseat.com.passin.controllers.AttendeeController#getAttendeeBadge(Ljava/lang/String;LUriComponentsBuilder;)LResponseEntity;42
+
+method43
+
+(19:5)-(23:6)44
+
+getAttendeeBadge45
+
+ResponseEntity47
+
+returns48
+2
+,Recovered#typeBindingLUriComponentsBuilder;050
+
+	has param51
+
+
+GetMapping53
+(
+"Recovered#typeBindingLGetMapping;055
+6
+0Recovered#typeBindingLAttendeeBadgeResponseDTO;057
+
+PathVariable59
+*
+$Recovered#typeBindingLPathVariable;061
+
+
+references62
+Ñ
+~rocketseat.com.passin.controllers.AttendeeController#registerCheckIn(Ljava/lang/String;LUriComponentsBuilder;)LResponseEntity;64
+
+(25:5)-(34:6)65
+
+registerCheckIn66
+
+PostMapping68
+)
+#Recovered#typeBindingLPostMapping;070J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jˆ
+M
+32G
+323334 *
+1# (228:5B$
+
+
+11
+35
+
+
+13
+36
+
+
+15
+37
+M
+63G
+636443 *
+1 (*28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66
+
+21
+212219
+
+38
+383919
+
+49
+495019
+
+17
+171819
+
+28
+282919
+
+60
+606119
+
+30
+303119
+
+69
+697019
+
+24
+242519
+
+46
+464719
+
+52
+525319
+
+56
+565719
+
+67
+676819
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+26
+262719
+M
+41G
+414243 *
+15 (E28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+
+54
+545519
+
+58
+585919r˘
+
+81720*
+1 (
+
+82123*
+1 (
+
+82420*
+1 (
+
+82623*
+1 (
+
+82820*
+1 (
+
+83023*
+1 (
+
+323840*
+1 ("
+
+323823*
+1 ("
+
+323823*
+1# (2
+
+414648*
+1 (4
+
+414951*
+1g ({
+
+415220*
+1 ('
+
+415423*
+1 (
+
+414623*
+1 (
+
+415623*
+1 (3
+
+415820*
+1F (S
+
+416023*
+1G (S
+
+414940*
+1| (ê
+
+414923*
+1g ({
+
+415640*
+1" (*
+
+415623*
+1	 (!
+
+41823*
+1- (1
+
+41862*
+1- (1
+
+413823*
+12 (A
+
+413262*
+12 (A
+
+634648*
+1 (
+
+634951*
+1L (`
+
+636720*
+1 (+
+
+636923*
+1 (
+
+634623*
+1 (
+
+635820*
+1+ (8
+
+636023*
+1, (8
+
+634940*
+1a (u
+
+634923*
+1L (`
+
+63823*
+1	 (
+
+63862*
+1	 (
+
+633823*
+1 (
+
+633262*
+1 (

@@ -14,7 +14,8 @@ import rocketseat.com.passin.dto.general.ErrorResponseDTO;
 @ControllerAdvice
 public class ExceptionEntityHandler {
     @ExceptionHandler(EventNotFoundException.class)
-    public ResponseEntity handleEventNotFound(EventNotFoundException exception){
+    public ResponseEntity handleEventNotFound(EventNotFoundException exception) {
+        Objects.requireNonNull(exception, "exception cannot be null");
         return ResponseEntity.notFound().build();
     }
 
